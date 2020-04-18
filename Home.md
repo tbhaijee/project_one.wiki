@@ -7,7 +7,10 @@ We found Walmart sale forecast data on Kaggle and will be working with the data 
 Questions:
 
 1) Should we focus on one holiday?
+ Ans: Maximum of 
+
 2) Sales amount for the week of holiday for each store?
+Ans:
 3) What should be criteria use for sale predication?
 4) what is our ultimate goal?
 
