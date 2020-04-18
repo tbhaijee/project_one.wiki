@@ -12,19 +12,16 @@ Our project consists of analyzing Walmart sales trend for Black Friday during th
 
 **Research Questions to Answer:**
 
-1) Sales amount for the week of holiday for each store?
-Ans: study sales data for that week from all stores
-
-2) What should be criteria use for sale predication?
-Ans: Using Walmart sales data from 2010 to 2013, narrow down to the weeks of sales after Thank's giving holiday for predicting black Friday sale for future years.
-Further our analysis will be narrow down to focus: 
- 1)3 highest sales departments 
- 2)top 3 stores  
- 3)four years.
-
-3) what is our ultimate goal?
-Identify the departments that should be stocked heavily for that week to generate high volume of revenue.
-Identify number of resources needed to support that week to support sales in those departments.
+1) What is the Black Friday sales revenue for each store?
+2) Identify the top three stores for highest revenues.
+3) Within the top three stores, identify the top three departments.
+4) Identify all the items from those top departments.
+5) How many items were marked down from the top three departments?
+6) How much is the revenue for the marked down items?
+7) Were there any other contributing factors towards the higher sales?
+8) Identify the departments that should be stocked heavily for that week to generate high volume of revenue.
+9) Identify number of resources needed to support that week to support sales in those departments.
+10) How does the unemployment rate effect the sales revenue during Black Friday?
 
 **Datasets to be Used:**
 
