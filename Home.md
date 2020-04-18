@@ -11,3 +11,6 @@ Questions:
 3) What should be criteria use for sale predication?
 4) what is our ultimate goal?
 
+Project Headline:
+
+Holiday Sales tells story Walmart?
