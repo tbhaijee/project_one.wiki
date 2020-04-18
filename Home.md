@@ -1,16 +1,17 @@
 **Project Title:**
+
 Prediction of Black Friday Walmart Sales Trend
 
 **Team "NexGen" Members:**
-Tasneem Bhaijee
-Hannah Golledge
-Yen Tran
-Adil Ahmed
+
+Tasneem Bhaijee, Hannah Golledge, Yen Tran, Adil Ahmed
 
 **Project Description/Outline:**
+
 Our project consists of analyzing Walmart sales trend for Black Friday during the course of years 2010 thru 2013 for future prediction.  Therefore, we will be analyzing historical sales data from the top 3 stores.  Additionally, from the 3 highest sales volume departments, we will analyze patterns in order to predict a maximum sales outcome.
 
 **Research Questions to Answer:**
+
 1) Sales amount for the week of holiday for each store?
 Ans: study sales data for that week from all stores
 
@@ -26,10 +27,12 @@ Identify the departments that should be stocked heavily for that week to generat
 Identify number of resources needed to support that week to support sales in those departments.
 
 **Datasets to be Used:**
+
 Walmart store dataset has been located from Kaggle:  
 https://www.kaggle.com/c/walmart-recruiting-store-sales-forecasting/data
 
 **Rough Breakdown of Tasks:**
+
 1.  Import csv file(s)
 2.  Cleanse data to support our goals
 3.  Develop scripts in order to do the analysis
