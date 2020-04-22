@@ -12,7 +12,7 @@ Our project consists of analyzing Walmart sales trend for Black Friday during th
 
 **Research Questions to Answer:**
 
-1) What is the Black Friday sales revenue for each store?
+1) What is the Black Friday/Cyber Monday sales revenue for each store?
 2) Identify the top three stores for highest revenues.
 3) Within the top three stores, identify the top three departments.
 4) Identify all the items from those top departments.
