@@ -17,11 +17,10 @@ Our project consists of analyzing Walmart sales trend for Black Friday during th
 3) Within the top three stores, identify the top three departments.
 4) Identify all the items from those top departments.
 5) How many items were marked down from the top three departments?
-6) How much is the revenue for the marked down items?
-7) Were there any other contributing factors towards the higher sales?
-8) Identify the departments that should be stocked heavily for that week to generate high volume of revenue.
-9) Identify number of resources needed to support that week to support sales in those departments.
-10) How does the unemployment rate effect the sales revenue during Black Friday?
+6) Were there any other contributing factors towards the higher sales?
+7) Identify the departments that should be stocked heavily for that week to generate high volume of revenue.
+8) Identify number of resources needed to support that week to support sales in those departments.
+9) How does the unemployment rate effect the sales revenue during Black Friday?
 
 **Datasets to be Used:**
 
